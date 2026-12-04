@@ -1,18 +1,21 @@
-import ProductList from './components/productlist'
-import { products } from './data/product'
+
+import MerchantList from './components/merchantlist';
+import { merchants } from './data/merchant';
+import './index.css';
 
 function App() {
   return (
-    <main style={{ maxWidth: '1000px', margin: '0 auto', padding: '24px 16px' }}>
-      <header>
-        <h1>Mini Katalog UMKM</h1>
-        <p>Menampilkan {products.length} produk pilihan lokal</p>
+    <main className="app-container">
+      <header className="app-header">
+        <h1>Direktori Mitra UMKM</h1>
+        <p>
+          Temukan berbagai mitra UMKM terbaik di sekitar Anda.
+        </p>
       </header>
 
-
-      <ProductList products={products} />
+      <MerchantList merchants={merchants} />
     </main>
-  )
+  );
 }
 
-export default App
+export default App;

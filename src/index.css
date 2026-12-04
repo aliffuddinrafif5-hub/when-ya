@@ -1,48 +1,144 @@
-.product-list {
+/* Pengaturan dasar halaman */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f6fa;
+  color: #222;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.app-header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.app-header h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.app-header p {
+  color: #666;
+}
+
+/* Grid daftar mitra */
+.merchant-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 16px;
-  padding: 16px 0;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
 }
 
-.product-card {
-  border: 1px solid #e2e8f0;
-  border-radius: 10px;
-  padding: 18px;
-  background: #ffffff;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+/* Kartu merchant */
+.merchant-card {
+  padding: 20px;
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  transition: transform 0.2s ease;
 }
 
-.product-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+.merchant-card:hover {
+  transform: translateY(-4px);
 }
 
-.product-card h3 {
-  margin: 0 0 8px;
-  font-size: 1.15rem;
-  color: #1a202c;
+.merchant-card h3 {
+  margin-top: 0;
+  color: #1f2937;
 }
 
-.product-card p {
-  margin: 6px 0;
-  color: #4a5568;
-  font-size: 0.9rem;
-  line-height: 1.45;
-}
-
-.badge {
+/* Status badge */
+.status-badge {
   display: inline-block;
-  padding: 2px 8px;
-  border-radius: 4px;
-  font-size: 0.75rem;
-  font-weight: 600;
-  background: #edf2f7;
-  color: #4a5568;
+  padding: 6px 12px;
+  margin: 5px 5px 5px 0;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
 }
 
-.stock-warning {
-  color: #e53e3e;
-  font-weight: 600;
+.badge-success {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.badge-warning {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.badge-danger {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.badge-neutral {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+/* Merchant yang sedang tutup */
+.merchant-closed {
+  opacity: 0.65;
+  background-color: #e5e7eb;
+  filter: grayscale(30%);
+}
+
+/* Kotak promo */
+.promo-box {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: #fff7ed;
+  border: 1px solid #fed7aa;
+  color: #9a3412;
+  font-weight: bold;
+}
+
+/* Rating */
+.rating-label {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.rating-high {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.rating-medium {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.rating-low {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+  .app-container {
+    padding: 20px 15px;
+  }
+
+  .app-header h1 {
+    font-size: 24px;
+  }
+
+  .merchant-list {
+    grid-template-columns: 1fr;
+  }
 }
