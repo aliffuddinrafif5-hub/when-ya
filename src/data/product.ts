@@ -11,6 +11,7 @@ export const products: Product[] = [
         category_id: 1,
         merchant_name: 'Dapur Bu Sari',
         creeated_at: '2026-01-12T08:00:00Z',
+        sku: '01'
     },
     {
         id: 5,
@@ -22,6 +23,7 @@ export const products: Product[] = [
         category_id: 3,
         merchant_name: 'Butik Kirana',
         creeated_at: '2026-02-25T09:00:00Z',
+        sku: '02'
     },
     {
         id: 3,
@@ -33,5 +35,6 @@ export const products: Product[] = [
         category_id: 1,
         merchant_name: 'Kue Mbak Rina',
         creeated_at: '2026-01-20T10:00:00Z',
+        sku: '03'
     },
 ]

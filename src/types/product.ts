@@ -10,5 +10,6 @@ export interface Product {
     merchant_name: string;
     category_id: number;
     creeated_at: string;
+    sku: string;
 }
 
