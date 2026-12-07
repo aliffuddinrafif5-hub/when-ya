@@ -2,6 +2,7 @@ import MerchantList from './components/merchantlist'
 import { merchants } from './data/merchant.ts'
 import ProductList from './components/productlist.tsx'
 import { products } from './data/product'
+import ProductCounter from './components/Productcounter.tsx'
 import './App.css'
 
 function App() {
@@ -16,6 +17,9 @@ function App() {
 
       <h2>Direktori Mitra UMKM</h2>
       <MerchantList merchants={merchants} />
+
+      <ProductCounter />
+
     </main>
   )
 }
