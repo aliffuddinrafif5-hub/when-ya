@@ -2,7 +2,7 @@ import MerchantList from "./components/merchantlist";
 import ProductCounter from "./components/ProductCounter";
 import { merchants }  from "./data/merchant";
 import ProductsPage from "./page/productpage";
-import SimpleFormPreview from "./components/simpleformpreview";
+import SimpleFormPreview from "./components/SimpleFormPreview";
 
 function App() {
   return (
