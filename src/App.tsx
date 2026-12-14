@@ -2,6 +2,7 @@ import MerchantList from "./components/merchantlist";
 import ProductCounter from "./components/ProductCounter";
 import { merchants }  from "./data/merchant";
 import ProductsPage from "./page/productpage";
+import SimpleFormPreview from "./components/simpleformpreview";
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
       <MerchantList merchants={merchants} />
 
       <ProductCounter />
+      <SimpleFormPreview />
     </main>
   );
 }
