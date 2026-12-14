@@ -1,23 +1,14 @@
-import type { Product } from '../types/product'
-import ProductCard from './productcard'
+import type { Product } from "../types/product";
+import ProductCard from "./productcard";
 
-interface ProductListProps {
-    products: Product[]
+function ProductList({ products }: { products: Product[] }) {
+  return (
+    <div className="product-list">
+      {products.map((product) => (
+        <ProductCard key={product.id} product={product} />
+      ))}
+    </div>
+  );
 }
 
-function ProductList({ products }: ProductListProps) {
-    if (products.length === 0) {
-        return <p className="empty-message">Belum ada produk untuk ditampilkan.</p>
-    }
-
-    return (
-        <div className="product-list">
-            {products.map((product) => (
-
-                <ProductCard key={product.id} product={product} />
-            ))}
-        </div>
-    )
-}
-
-export default ProductList
+export default ProductList;

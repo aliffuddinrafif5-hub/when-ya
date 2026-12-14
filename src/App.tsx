@@ -1,27 +1,25 @@
-import MerchantList from './components/merchantlist'
-import { merchants } from './data/merchant.ts'
-import ProductList from './components/productlist.tsx'
-import { products } from './data/product'
-import ProductCounter from './components/Productcounter.tsx'
-import './App.css'
+import MerchantList from "./components/merchantlist";
+import ProductCounter from "./components/ProductCounter";
+import { merchants }  from "./data/merchant";
+import ProductsPage from "./page/productpage";
 
 function App() {
   return (
-    <main style={{ maxWidth: '1000px', margin: '0 auto', padding: '24px 16px' }}>
+    <main
+      style={{ maxWidth: "1000px", margin: "0 auto", padding: "24px 16px" }}
+    >
       <header>
         <h1>Mini Katalog UMKM</h1>
-        <p>Menampilkan {products.length} produk pilihan lokal</p>
+        <p>Menampilkan produk pilihan lokal</p>
       </header>
 
-      <ProductList products={products} />
+      <ProductsPage />
 
-      <h2>Direktori Mitra UMKM</h2>
       <MerchantList merchants={merchants} />
 
       <ProductCounter />
-
     </main>
-  )
+  );
 }
 
-export default App
+export default App;
